@@ -15,7 +15,7 @@ public class BubbleSort {
         }
     }
         for(int k:arr){
-            System.out.println(k);
+            System.out.gprintln(k);
         }
     }
 }
